@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфоліо</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+    
+    <nav class="navbar">
+        <div class="logo">Portfolio</div>
+        <ul class="nav-links">
+            <li><a href="#home" data-uk="Головна" data-en="Home" data-de="Startseite" data-ja="ホーム">Головна</a></li>
+            <li><a href="#about" data-uk="Про мене" data-en="About" data-de="Über mich" data-ja="私について">Про мене</a></li>
+            <li><a href="#projects" data-uk="Проєкти" data-en="Projects" data-de="Projekte" data-ja="プロジェクト">Проєкти</a></li>
+            <li><a href="#contact" data-uk="Контакти" data-en="Contact" data-de="Kontakt" data-ja="お問い合わせ">Контакти</a></li>
+        </ul>
+        <div class="lang-switcher">
+            <button class="lang-btn active" data-lang="uk">UA</button>
+            <button class="lang-btn" data-lang="en">ENG</button>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="glitch" data-text="Привіт, WhiteVine, ну чи просто Вайн" 
+                data-uk="Привіт, WhiteVine, ну чи просто Вайн"
+                data-en="Hello, WhiteVine, or just Vine"
+                data-de="Hallo, WhiteVine, oder einfach Vine"
+                data-ja="こんにちは、WhiteVine、またはただのVine">Привіт, WhiteVine, ну чи просто Вайн</h1>
+            <p class="subtitle" 
+                data-uk="Створюю сучасні веб-рішення"
+                data-en="Creating modern web solutions"
+                data-de="Erstelle moderne Web-Lösungen"
+                data-ja="モダンなWebソリューションを作成">Створюю сучасні веб-рішення</p>
+            <a href="#projects" class="cta-button"
+                data-uk="Переглянути роботи"
+                data-en="View Works"
+                data-de="Arbeiten ansehen"
+                data-ja="作品を見る">Переглянути роботи</a>
+        </div>
+        <div class="hero-bg"></div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title"
+                data-uk="Про мене"
+                data-en="About Me"
+                data-de="Über mich"
+                data-ja="私について">Про мене</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-description"
+                        data-uk="Я Вайн, маю досвід в створенні сайтів, хочу заробити на своїх вміннях, поки що я буду практикуватись в Фріансі, сподіваюся що ви замовите сайт в мене)"
+                        data-en="I'm Vine, I have experience in creating websites, I want to earn from my skills, for now I'll be practicing on Freelance, I hope you'll order a website from me)"
+                        data-de="Ich bin Vine, ich habe Erfahrung in der Erstellung von Websites, ich möchte mit meinen Fähigkeiten Geld verdienen, vorerst werde ich auf Freelance üben, ich hoffe, Sie bestellen eine Website bei mir)"
+                        data-ja="私はVineです。ウェブサイト作成の経験があり、自分のスキルで稼ぎたいと思っています。今はフリーランスで練習します。あなたが私にウェブサイトを注文してくれることを願っています)">Я Вайн, маю досвід в створенні сайтів, хочу заробити на своїх вміннях, поки що я буду практикуватись в Фріансі, сподіваюся що ви замовите сайт в мене)</p>
+                    <div class="skills">
+                        <div class="skill-item">CSS</div>
+                        <div class="skill-item">HTML</div>
+                        <div class="skill-item">JS</div>
+                        <div class="skill-item">Python</div>
+                        <div class="skill-item">Англійська 🇬🇧</div>
+                        <div class="skill-item">Українська 🇺🇦</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title"
+                data-uk="Мої проєкти"
+                data-en="My Projects"
+                data-de="Meine Projekte"
+                data-ja="私のプロジェクト">Мої проєкти</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image"></div>
+                    <div class="project-info">
+                        <h3 data-uk="Проєкт 1" data-en="Project 1" data-de="Projekt 1" data-ja="プロジェクト1">Проєкт 1</h3>
+                        <p data-uk="Опис проєкту та використані технології" data-en="Project description and technologies used" data-de="Projektbeschreibung und verwendete Technologien" data-ja="プロジェクトの説明と使用技術">Опис проєкту та використані технології</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image"></div>
+                    <div class="project-info">
+                        <h3 data-uk="Проєкт 2" data-en="Project 2" data-de="Projekt 2" data-ja="プロジェクト2">Проєкт 2</h3>
+                        <p data-uk="Опис проєкту та використані технології" data-en="Project description and technologies used" data-de="Projektbeschreibung und verwendete Technologien" data-ja="プロジェクトの説明と使用技術">Опис проєкту та використані технології</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image"></div>
+                    <div class="project-info">
+                        <h3 data-uk="Проєкт 3" data-en="Project 3" data-de="Projekt 3" data-ja="プロジェクト3">Проєкт 3</h3>
+                        <p data-uk="Опис проєкту та використані технології" data-en="Project description and technologies used" data-de="Projektbeschreibung und verwendete Technologien" data-ja="プロジェクトの説明と使用技術">Опис проєкту та використані технології</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title"
+                data-uk="Зв'яжіться зі мною"
+                data-en="Contact Me"
+                data-de="Kontaktiere mich"
+                data-ja="お問い合わせ">Зв'яжіться зі мною</h2>
+            <div class="contact-content">
+                <a href="mailto:whitevine697@gmail.com" class="contact-link">whitevine697@gmail.com</a>
+                <div class="social-links">
+                    <a href="https://discord.com/users/whitevine" class="social-link">Discord: @whitevine</a>
+                    <a href="https://t.me/wh1tevine" class="social-link">Telegram: @wh1tevine</a>
+                    <a href="tel:+380639414380" class="social-link">+380 639 414 380</a>
+                </div>
+            </div>
+        </div>
+        <div class="corner-image">
+            <img src="https://i.postimg.cc/SjqyHmn3/image.png" alt="Corner decoration">
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
